@@ -1,0 +1,28 @@
+# JDK and Maven (users should download these separately)
+hospital-management-system/java-gui/jdk-17.0.8.1+1/
+hospital-management-system/java-gui/jdk.zip
+hospital-management-system/maven-temp/
+hospital-management-system/maven.zip
+
+# Build outputs
+hospital-management-system/backend/build/
+hospital-management-system/java-gui/target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.class
+*.exe
+*.o
+*.obj
+
+# Log files
+*.log
+nul
